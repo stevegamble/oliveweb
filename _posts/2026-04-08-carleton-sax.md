@@ -28,18 +28,18 @@ July by Michael Torke (1961-)
 
 ## Rideau Raccoon Quartet
 
-Song 1 by tbd
+After You've Gone by Turner Layton (1894-1978), arranged by Ramsey Zalzalah
 - Olive Gamble, soprano saxophone
-- Sam, alto saxophone
+- Sam Schroeter, alto saxophone
 - Sam, tenor saxophone
 - Lee Zalzalah, baritone saxophone
-{% include youtubeplayer.html id="D4QDpURMKYs" title="song 1" %}
+{% include youtubeplayer.html id="D4QDpURMKYs" title="After You've Gone" %}
 
 ---
 
 Diffusion, Mvt 4: Hip Hop by Gordon Goodwin (1954-2025)
 - Olive Gamble, soprano saxophone
-- Sam, alto saxophone
+- Sam Schroeter, alto saxophone
 - Sam, tenor saxophone
 - Lee Zalzalah, baritone saxophone
 {% include youtubeplayer.html id="8AmlWVGq0kc" title="Diffusion, Mvt 4: Hip Hop" %}
