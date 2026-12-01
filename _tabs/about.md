@@ -15,6 +15,7 @@ I am proficient in music theory and with using notation softwares and DAWs.  I a
 ### Performing Musician (since 2022)
 Including:
 - Pit orchestra for *Legally Blond* (2026), *Urinetown* (2026), and *Into the Woods* (2024)
+- Piano/keyboard with *Oh Canada Eh!?* (2026 - current)
 - Carleton Saxophone ensemble (2025 - current)
 - Studio musician with Justin Coutu (2025)
 
