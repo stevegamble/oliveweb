@@ -3,7 +3,7 @@ title: Carleton First-Year Recital, March 6 2026
 description: >-
   First year student recital
 categories: [Performance]
-tags: [Carleton, Bossa Nova, Jazz, Saxaphone, 1st Year]
+tags: [Carleton, Bossa Nova, Jazz, Saxophone, 1st Year]
 image:
   path: /assets/img/posts/carleton-recital-march-2026.png
 ---
