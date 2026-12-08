@@ -20,7 +20,7 @@ Senor Mouse (1972) by [Chick Corea](https://en.wikipedia.org/wiki/Chick_Corea){:
 
 ## Also performed on
 
-title (date) by [composer](url){:target="_blank"} (bbb-ddd)
+title (date) by composer (bbb-ddd)
 - ..., Percussion
 - Ramsey Zalzalah, Trumpet
 - Olive Gamble, Alto Saxophone
